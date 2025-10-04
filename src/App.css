@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body, #root {
+    height: 100dvh;
+    width: 100%;
+}
+
+.red{
+    background-color: red;
+}
